@@ -1,0 +1,322 @@
+{\rtf1\ansi\ansicpg1252\cocoartf2822
+\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\fswiss\fcharset0 Helvetica;}
+{\colortbl;\red255\green255\blue255;}
+{\*\expandedcolortbl;;}
+\margl1440\margr1440\vieww11520\viewh8400\viewkind0
+\pard\tx720\tx1440\tx2160\tx2880\tx3600\tx4320\tx5040\tx5760\tx6480\tx7200\tx7920\tx8640\pardirnatural\partightenfactor0
+
+\f0\fs24 \cf0 <!DOCTYPE html>\
+<html lang="en">\
+<head>\
+    <meta charset="UTF-8">\
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">\
+    <title>UMBC Academic Portal | University of Maryland, Baltimore County</title>\
+    <style>\
+        /* === ALL CSS STYLES IN ONE PLACE === */\
+        * \{ margin: 0; padding: 0; box-sizing: border-box; \}\
+        :root \{ --umbc-black: #000000; --umbc-gold: #FFC72C; --umbc-dark-gold: #E6B400; \}\
+        body \{ font-family: Arial, sans-serif; line-height: 1.6; color: #333; \}\
+        .container \{ max-width: 1200px; margin: 0 auto; padding: 0 20px; \}\
+        \
+        /* Alert Banner */\
+        .alert-banner \{ background: #C8102E; color: white; padding: 10px; text-align: center; font-size: 14px; \}\
+        \
+        /* Header */\
+        .main-header \{ background: black; color: white; \}\
+        .header-top \{ padding: 15px 0; border-bottom: 3px solid var(--umbc-gold); \}\
+        .header-top .container \{ display: flex; justify-content: space-between; align-items: center; \}\
+        .logo \{ display: flex; align-items: center; text-decoration: none; color: white; \}\
+        .logo-icon \{ background: var(--umbc-gold); color: black; font-weight: bold; padding: 8px 12px; margin-right: 15px; \}\
+        .logo-text \{ display: flex; flex-direction: column; \}\
+        .logo-title \{ font-size: 14px; \}\
+        .logo-subtitle \{ font-size: 18px; font-weight: bold; \}\
+        .portal-btn \{ background: var(--umbc-gold); color: black; padding: 10px 20px; border-radius: 4px; text-decoration: none; \}\
+        \
+        /* Navigation */\
+        .main-nav \{ background: #333; \}\
+        .nav-menu \{ display: flex; list-style: none; \}\
+        .nav-menu a \{ color: white; text-decoration: none; padding: 15px 20px; display: block; \}\
+        .nav-menu a:hover \{ background: #444; \}\
+        \
+        /* Hero Section */\
+        .hero \{ background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=1600'); background-size: cover; color: white; padding: 60px 0; text-align: center; \}\
+        .hero h1 \{ font-size: 2.5rem; margin-bottom: 20px; \}\
+        .btn \{ display: inline-block; padding: 12px 30px; border-radius: 4px; text-decoration: none; margin: 10px; \}\
+        .btn-gold \{ background: var(--umbc-gold); color: black; \}\
+        .btn-outline \{ background: transparent; color: white; border: 2px solid white; \}\
+        \
+        /* Quick Links */\
+        .quick-links \{ padding: 60px 0; background: #f5f5f5; \}\
+        .section-title \{ font-size: 2rem; text-align: center; margin-bottom: 40px; \}\
+        .links-grid \{ display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; \}\
+        .link-card \{ background: white; padding: 30px; border-radius: 8px; text-decoration: none; color: #333; border-top: 4px solid var(--umbc-gold); \}\
+        \
+        /* News Section */\
+        .news-section \{ padding: 60px 0; \}\
+        .news-grid \{ display: grid; grid-template-columns: 2fr 1fr; gap: 40px; \}\
+        .news-featured \{ background: white; border-radius: 8px; overflow: hidden; \}\
+        \
+        /* Footer */\
+        .main-footer \{ background: black; color: white; padding: 60px 0 30px; \}\
+        .footer-top \{ display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 40px; margin-bottom: 40px; \}\
+        \
+        /* Responsive */\
+        @media (max-width: 768px) \{\
+            .nav-menu \{ flex-direction: column; \}\
+            .news-grid \{ grid-template-columns: 1fr; \}\
+            .links-grid \{ grid-template-columns: 1fr; \}\
+        \}\
+    </style>\
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">\
+</head>\
+<body>\
+    <!-- Emergency Alert Banner -->\
+    <div class="alert-banner">\
+        <i class="fas fa-exclamation-circle"></i> DEMONSTRATION WEBSITE - Not affiliated with UMBC\
+    </div>\
+\
+    <!-- Main Header -->\
+    <header class="main-header">\
+        <div class="header-top">\
+            <div class="container">\
+                <a href="#home" class="logo">\
+                    <div class="logo-icon">UMBC</div>\
+                    <div class="logo-text">\
+                        <span class="logo-title">UNIVERSITY OF MARYLAND</span>\
+                        <span class="logo-subtitle">BALTIMORE COUNTY</span>\
+                    </div>\
+                </a>\
+                <a href="#portal" class="portal-btn">\
+                    <i class="fas fa-user-circle"></i> MyUMBC Portal\
+                </a>\
+            </div>\
+        </div>\
+        \
+        <!-- Navigation -->\
+        <nav class="main-nav">\
+            <div class="container">\
+                <ul class="nav-menu">\
+                    <li><a href="#home"><i class="fas fa-home"></i> Home</a></li>\
+                    <li><a href="#academics"><i class="fas fa-graduation-cap"></i> Academics</a></li>\
+                    <li><a href="#admissions"><i class="fas fa-users"></i> Admissions</a></li>\
+                    <li><a href="#research"><i class="fas fa-flask"></i> Research</a></li>\
+                    <li><a href="#faculty"><i class="fas fa-chalkboard-teacher"></i> Faculty</a></li>\
+                    <li><a href="#resources"><i class="fas fa-life-ring"></i> Resources</a></li>\
+                </ul>\
+            </div>\
+        </nav>\
+    </header>\
+\
+    <!-- Hero Section -->\
+    <section class="hero" id="home">\
+        <div class="container">\
+            <h1>An Honors University in Maryland</h1>\
+            <p>Innovation. Research. Community.</p>\
+            <div class="hero-buttons">\
+                <a href="#portal" class="btn btn-gold">Access MyUMBC Portal</a>\
+                <a href="#academics" class="btn btn-outline">Explore Academics</a>\
+            </div>\
+        </div>\
+    </section>\
+\
+    <!-- Quick Links -->\
+    <section class="quick-links">\
+        <div class="container">\
+            <h2 class="section-title">Quick Access</h2>\
+            <div class="links-grid">\
+                <a href="#portal" class="link-card">\
+                    <div class="link-icon"><i class="fas fa-user-graduate"></i></div>\
+                    <h3>Student Portal</h3>\
+                    <p>Access grades, courses, and academic resources</p>\
+                </a>\
+                <a href="#courses" class="link-card">\
+                    <div class="link-icon"><i class="fas fa-book-open"></i></div>\
+                    <h3>Course Catalog</h3>\
+                    <p>Browse academic programs and course offerings</p>\
+                </a>\
+                <a href="#grades" class="link-card">\
+                    <div class="link-icon"><i class="fas fa-chart-bar"></i></div>\
+                    <h3>View Grades</h3>\
+                    <p>Check your academic performance</p>\
+                </a>\
+                <a href="#email" class="link-card">\
+                    <div class="link-icon"><i class="fas fa-envelope"></i></div>\
+                    <h3>Campus Email</h3>\
+                    <p>Access your university email account</p>\
+                </a>\
+            </div>\
+        </div>\
+    </section>\
+\
+    <!-- News Section -->\
+    <section class="news-section">\
+        <div class="container">\
+            <h2 class="section-title">UMBC News</h2>\
+            <div class="news-grid">\
+                <div class="news-featured">\
+                    <div class="news-content" style="padding: 30px;">\
+                        <h3>Spring 2024 Registration Now Open</h3>\
+                        <p>Register for spring courses through the student portal. Deadline is December 15, 2023.</p>\
+                    </div>\
+                </div>\
+                <div class="news-sidebar">\
+                    <div class="news-item" style="padding: 20px; border-bottom: 1px solid #eee;">\
+                        <h4>Research Symposium</h4>\
+                        <p>Annual undergraduate research event on April 15</p>\
+                    </div>\
+                    <div class="news-item" style="padding: 20px;">\
+                        <h4>Campus Career Fair</h4>\
+                        <p>200+ employers recruiting UMBC students</p>\
+                    </div>\
+                </div>\
+            </div>\
+        </div>\
+    </section>\
+\
+    <!-- Student Portal Section -->\
+    <section id="portal" style="padding: 60px 0; background: #f8f9fa;">\
+        <div class="container">\
+            <h2 class="section-title">Student Portal Login</h2>\
+            <div style="max-width: 400px; margin: 0 auto; background: white; padding: 40px; border-radius: 10px; border-top: 5px solid var(--umbc-gold);">\
+                <h3><i class="fas fa-lock"></i> Student Login</h3>\
+                <p style="margin: 20px 0;">Use any username/password to login (demo)</p>\
+                \
+                <div style="margin-bottom: 20px;">\
+                    <label>Username:</label>\
+                    <input type="text" style="width: 100%; padding: 10px; margin-top: 5px; border: 1px solid #ddd;">\
+                </div>\
+                \
+                <div style="margin-bottom: 20px;">\
+                    <label>Password:</label>\
+                    <input type="password" style="width: 100%; padding: 10px; margin-top: 5px; border: 1px solid #ddd;">\
+                </div>\
+                \
+                <button onclick="login()" style="width: 100%; padding: 12px; background: var(--umbc-gold); border: none; border-radius: 4px; font-weight: bold; cursor: pointer;">\
+                    <i class="fas fa-sign-in-alt"></i> Login to Portal\
+                </button>\
+                \
+                <p style="margin-top: 20px; font-size: 12px; color: #666;">\
+                    <i class="fas fa-info-circle"></i> This is a demonstration. No real login required.\
+                </p>\
+            </div>\
+        </div>\
+    </section>\
+\
+    <!-- Grades Preview -->\
+    <section id="grades" style="padding: 60px 0; display: none;" id="gradesSection">\
+        <div class="container">\
+            <h2 class="section-title">Student Grades Dashboard</h2>\
+            <div style="background: white; padding: 30px; border-radius: 8px;">\
+                <h3>Demo Student - Computer Science</h3>\
+                <p>Spring 2024 Semester | GPA: 3.67</p>\
+                \
+                <table style="width: 100%; margin-top: 20px; border-collapse: collapse;">\
+                    <thead style="background: #f5f5f5;">\
+                        <tr>\
+                            <th style="padding: 15px; text-align: left;">Course</th>\
+                            <th style="padding: 15px; text-align: left;">Instructor</th>\
+                            <th style="padding: 15px; text-align: left;">Grade</th>\
+                        </tr>\
+                    </thead>\
+                    <tbody>\
+                        <tr style="border-bottom: 1px solid #eee;">\
+                            <td style="padding: 15px;">CMSC 201 - Computer Science I</td>\
+                            <td style="padding: 15px;">Dr. Smith</td>\
+                            <td style="padding: 15px; font-weight: bold;">A-</td>\
+                        </tr>\
+                        <tr style="border-bottom: 1px solid #eee;">\
+                            <td style="padding: 15px;">MATH 151 - Calculus I</td>\
+                            <td style="padding: 15px;">Prof. Johnson</td>\
+                            <td style="padding: 15px; font-weight: bold;">B+</td>\
+                        </tr>\
+                        <tr>\
+                            <td style="padding: 15px;">ENGL 100 - Composition</td>\
+                            <td style="padding: 15px;">Dr. Williams</td>\
+                            <td style="padding: 15px; font-weight: bold;">A</td>\
+                        </tr>\
+                    </tbody>\
+                </table>\
+                \
+                <button onclick="goBack()" style="margin-top: 30px; padding: 10px 20px; background: #666; color: white; border: none; border-radius: 4px; cursor: pointer;">\
+                    <i class="fas fa-arrow-left"></i> Back to Home\
+                </button>\
+            </div>\
+        </div>\
+    </section>\
+\
+    <!-- Footer -->\
+    <footer class="main-footer">\
+        <div class="container">\
+            <div class="footer-top">\
+                <div>\
+                    <h4>ACADEMICS</h4>\
+                    <ul style="list-style: none; margin-top: 15px;">\
+                        <li><a href="#" style="color: #ccc; text-decoration: none;">Undergraduate Programs</a></li>\
+                        <li><a href="#" style="color: #ccc; text-decoration: none;">Graduate Programs</a></li>\
+                        <li><a href="#" style="color: #ccc; text-decoration: none;">Academic Calendar</a></li>\
+                    </ul>\
+                </div>\
+                <div>\
+                    <h4>CONTACT</h4>\
+                    <p style="margin-top: 15px; color: #ccc;">\
+                        <i class="fas fa-map-marker-alt"></i> 1000 Hilltop Circle<br>\
+                        Baltimore, MD 21250<br>\
+                        <i class="fas fa-phone"></i> (410) 455-1000\
+                    </p>\
+                </div>\
+            </div>\
+            <div style="text-align: center; padding-top: 30px; border-top: 1px solid #333; color: #999; font-size: 14px;">\
+                <p>&copy; 2024 Demonstration Website - Not affiliated with UMBC</p>\
+                <p>For educational purposes only</p>\
+            </div>\
+        </div>\
+    </footer>\
+\
+    <!-- Simple JavaScript -->\
+    <script>\
+        function login() \{\
+            // Hide homepage sections\
+            document.querySelector('.hero').style.display = 'none';\
+            document.querySelector('.quick-links').style.display = 'none';\
+            document.querySelector('.news-section').style.display = 'none';\
+            document.querySelector('#portal').style.display = 'none';\
+            \
+            // Show grades section\
+            document.getElementById('gradesSection').style.display = 'block';\
+            \
+            // Scroll to grades\
+            document.getElementById('gradesSection').scrollIntoView(\{behavior: 'smooth'\});\
+        \}\
+        \
+        function goBack() \{\
+            // Show homepage sections\
+            document.querySelector('.hero').style.display = 'block';\
+            document.querySelector('.quick-links').style.display = 'block';\
+            document.querySelector('.news-section').style.display = 'block';\
+            document.querySelector('#portal').style.display = 'block';\
+            \
+            // Hide grades section\
+            document.getElementById('gradesSection').style.display = 'none';\
+            \
+            // Scroll to top\
+            window.scrollTo(\{top: 0, behavior: 'smooth'\});\
+        \}\
+        \
+        // Make navigation links work\
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => \{\
+            anchor.addEventListener('click', function(e) \{\
+                const targetId = this.getAttribute('href');\
+                if(targetId === '#portal') return; // Let login() handle this\
+                \
+                if(targetId !== '#home') \{\
+                    e.preventDefault();\
+                    const targetElement = document.querySelector(targetId);\
+                    if(targetElement) \{\
+                        targetElement.scrollIntoView(\{behavior: 'smooth'\});\
+                    \}\
+                \}\
+            \});\
+        \});\
+    </script>\
+</body>\
+</html>}
